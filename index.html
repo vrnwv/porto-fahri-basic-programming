@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profil Mahasiswa</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="#tentang">fahri dwi hartanto</a>
+      <nav aria-label="Navigasi utama">
+        <a href="#tentang">Tentang</a>
+        <a href="#keahlian">Keahlian</a>
+        <a href="#pendidikan">Pendidikan</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="tentang">
+        <img
+          class="profile-photo"
+          src="WhatsApp%20Image%202026-10-02%20at%2013.59.30.jpeg"
+          alt="Foto profil mahasiswa"
+        />
+        <header class="hero-copy">
+          <h1>Halo, saya<br /><span>fahri dwi hartanto</span></h1>
+          <p class="student-info">
+            NIM: 2026106755<br />Program Studi: Sistem Informasi <br />
+            Kalbis unviversity
+          </p>
+        </header>
+      </section>
+
+      <section class="section" id="keahlian">
+        <h2>Keahlian &amp; tujuan</h2>
+        <section class="columns" aria-label="Keahlian dan langkah proyek">
+          <article class="card">
+            <h3>Keahlian</h3>
+            <ul>
+              <li>Frontend Development</li>
+              <li>UI/UX Design</li>
+              <li>Project Management</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Langkah proyek</h3>
+            <ol>
+              <li>Analisis kebutuhan</li>
+              <li>Perancangan wireframe</li>
+              <li>Implementasi kode</li>
+            </ol>
+          </article>
+        </section>
+      </section>
+
+      <section class="section edukasi" id="pendidikan">
+        <h2>Pendidikan</h2>
+        <figure class="table-wrap" aria-label="Tabel riwayat pendidikan">
+          <table>
+            <thead>
+              <tr>
+                <th>Tahun / Hari</th>
+                <th>prodi</th>
+                <th>Keterangan</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>2024—Sekarang</td>
+                <td>S1 Sistem Informasi</td>
+                <td>Aktif</td>
+              </tr>
+            </tbody>
+          </table>
+        </figure>
+      </section>
+
+      <section class="section" id="kontak">
+        <h2>Kontak</h2>
+        <section
+          class="columns contact-columns"
+          aria-label="Formulir dan lokasi kampus"
+        >
+          <form action="#" method="get">
+            <h3>Kirim pesan</h3>
+            <label for="nama">Nama</label>
+            <input
+              id="nama"
+              name="nama"
+              type="text"
+              placeholder="Nama lengkap"
+              required
+            />
+
+            <label for="email">Email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="nama@email.com"
+              required
+            />
+
+            <label for="kategori">Kategori</label>
+            <select id="kategori" name="kategori">
+              <option value="">Pilih kategori</option>
+              <option value="kolaborasi">Kolaborasi</option>
+              <option value="diskusi">Diskusi</option>
+              <option value="lainnya">Lainnya</option>
+            </select>
+
+            <fieldset class="radio-row">
+              <legend>Status</legend>
+              <label
+                ><input type="radio" name="status" value="mahasiswa" />
+                Mahasiswa</label
+              >
+              <label
+                ><input type="radio" name="status" value="umum" /> Umum</label
+              >
+            </fieldset>
+
+            <label for="pesan">Pesan</label>
+            <textarea
+              id="pesan"
+              name="pesan"
+              rows="4"
+              placeholder="Tulis pesan..."
+              required
+            ></textarea>
+            <button class="button" type="submit">Kirim</button>
+          </form>
+
+          <aside class="map-card">
+            <h3>Lokasi kampus</h3>
+            <p>Kalbis unviversity</p>
+            <iframe
+              title="Peta lokasi kampus"
+              src="https://maps.google.com/maps?q=Kalbis%20University%2C%20Jakarta&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+            >
+            </iframe>
+          </aside>
+        </section>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 fahri dwi hartanto</p>
+      <a href="#tentang">Kembali ke atas ↑</a>
+    </footer>
+  </body>
+</html>
